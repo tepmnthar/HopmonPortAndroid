@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="132" android:viewportHeight="132">
+    <path android:fillColor="#13243F" android:pathData="M0,0H132V132H0Z" />
+    <!-- Center the original gem within the adaptive icon's 66dp safe circle. -->
+    <group android:translateX="18" android:translateY="18">
+        <path android:fillColor="#5AF2CB" android:pathData="M48,9L81,43L48,87L15,43Z" />
+        <path android:fillColor="#B3FFF0" android:pathData="M48,9L33,43H15Z" />
+        <path android:fillColor="#1A95AC" android:pathData="M15,43H33L48,87ZM81,43H63L48,87Z" />
+        <path android:fillColor="#0A3656" android:pathData="M35,29H44V41H52V29H61V59H52V49H44V59H35Z" />
+    </group>
+</vector>

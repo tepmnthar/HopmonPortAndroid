@@ -1,0 +1,7 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="settings" android:shortcutShortLabel="@string/settings"
+        android:icon="@mipmap/ic_launcher">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="org.hopmon.port.test" android:targetClass="org.hopmon.port.SettingsActivity" />
+    </shortcut>
+</shortcuts>

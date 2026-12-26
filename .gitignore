@@ -1,0 +1,36 @@
+# Local originals, imported assets, historical packages and generated test output.
+/original/
+/assets/
+/levels/
+/windows-*/
+/build*/
+/verification/
+/HopmonData*/
+/tools/assets-preview/
+/tools/disasm.txt
+*.zip
+*.apk
+*.aab
+*.apks
+*.pdb
+*.exe
+*.dll
+*.obj
+*.bmp
+*.mid
+*.wav
+__pycache__/
+
+# Local signing material and machine-specific settings
+/private/
+*.p12
+*.pfx
+*.keystore
+*.jks
+*.pem
+*.key
+*.signing.json
+signing.json
+keystore.properties
+.env
+HopmonDisplay.cfg

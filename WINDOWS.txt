@@ -1,0 +1,59 @@
+Hopmon  |  Windows x64  |  SDL3 and OpenGL
+
+Getting started
+
+1. Extract the program into a writable folder. Keep SDL3.dll beside Hopmon-SDL3.exe.
+2. Run Hopmon-SDL3.exe. Click Browse and select your original English Hopmon 2.0 ZIP.
+   Leave the ZIP compressed. An archive with the original name next to the EXE
+   is detected automatically on first use.
+3. Choose a window resolution or type a custom size such as 1280x720.
+   Choose a display mode and click Play.
+4. The game verifies the archive and imports 136 files into HopmonData beside
+   the EXE. The original executable is read as data and never run. Future
+   sessions verify and use the imported files offline. Keep the ZIP as a backup.
+   Browse again to repair damaged files.
+
+Supported archive
+Hopmon_v2.0_Win_Preinstalled_EN.zip
+Size  2,650,145 bytes
+SHA-1  be9d5f02c37ff0b245b00041e3f8818902794b2f
+Renaming is fine. Repacking the archive changes its checksum.
+
+Display
+
+Adaptive follows the window shape and expands the view horizontally or vertically.
+Original renders at 640x480 and uses nearest-neighbor scaling.
+Square, Classic and Widescreen keep a fixed aspect ratio at the available
+resolution. Black bars fill any unused space. Drag a window edge to resize.
+The launcher remembers your choices in HopmonDisplay.cfg beside the EXE.
+
+Controls
+
+Enter or Space      Skip the intro and confirm. Choose START on both menus.
+Arrow keys          Move or navigate
+Z or Shift          Fire
+X or Ctrl + arrows  Adjust the camera
+P                   Pause or resume
+Esc                 Back or abandon a stage
+F11                 Toggle fullscreen
+M                   Toggle sound
+
+Shoot the gates to open them. Return the crystals to the star platform and
+release the direction keys until all crystals have been delivered.
+Progress is kept separately in the SDL user folder LocalPorts\Hopmon-SDL3.
+The Windows game uses the keyboard or a physical controller.
+
+Optional shortcuts
+
+Drop the original ZIP onto the EXE to import and run directly.
+Use --choose to open setup and select a replacement ZIP.
+The following examples bypass setup with valid data. Display arguments
+apply only to that session. Supported modes are auto, original, 1:1, 4:3 and 16:9.
+
+Hopmon-SDL3.exe --data "%USERPROFILE%\Downloads\Hopmon_v2.0_Win_Preinstalled_EN.zip"
+Hopmon-SDL3.exe --display auto --size 1280x720
+Hopmon-SDL3.exe --display original --size 640x480
+Hopmon-SDL3.exe --data "%USERPROFILE%\Downloads\Hopmon_v2.0_Win_Preinstalled_EN.zip" --import-only
+
+This unofficial port ships without the original game assets.
+The original game and assets belong to Saito Games.
