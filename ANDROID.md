@@ -1,17 +1,17 @@
-# Hopmon for Android 1.0.0
+# Hopmon for Android 1.0.1
 
 The test build targets ARM64 devices running Android 8.0 or later with OpenGL ES 3.0. It supports either landscape orientation, physical controllers and optional touch controls. The Android interface defaults to English. Select Simplified Chinese in Language to translate Android screens. The original game artwork stays in English.
 
 ## Install and import
 
-1. Copy Hopmon-Android-1.0.0-arm64-test.apk and your original Hopmon_v2.0_Win_Preinstalled_EN.zip to the device. Keep the ZIP compressed.
+1. Copy Hopmon-Android-1.0.1-arm64-test.apk and your original Hopmon_v2.0_Win_Preinstalled_EN.zip to the device. Keep the ZIP compressed.
 2. Install the APK and open Hopmon Test. Without a physical gamepad, first enable Virtual controller in Touch Controls. Open Game Files, tap Choose ZIP and select the original English archive. The app receives access only to the selected document.
 3. After verification the app installs the files in HopmonData inside its sandbox. The ZIP can be moved or stored offline for future repairs.
 4. Choose START on the title and stage screens. Collect the crystals, return to the star platform and release the directional controls until the transfer completes.
 
 The original ZIP is 2,650,145 bytes and has SHA-1 be9d5f02c37ff0b245b00041e3f8818902794b2f. The name can change. Repacking the ZIP changes its checksum. The APK excludes the original executable, textures, models, maps and sound. The app verifies 136 installed resources on startup and supports re-import after damage.
 
-The test ID is `org.hopmon.port.test`. Builds 0.2.1 through 1.0.0 use the same local test certificate for upgrades. Versions 0.1.0 and 0.2.0 can coexist with this test app. Separate installs have separate progress, files and preferences. The production ID `org.hopmon.port` matches 0.1.0. Changing the signing certificate prevents a normal in-place upgrade from that build. Keep the older install and progress until migration is planned.
+The test ID is `org.hopmon.port.test`. Builds 0.2.1 through 1.0.1 use the same local test certificate for upgrades. Versions 0.1.0 and 0.2.0 can coexist with this test app. Separate installs have separate progress, files and preferences. The production ID `org.hopmon.port` matches 0.1.0. Changing the signing certificate prevents a normal in-place upgrade from that build. Keep the older install and progress until migration is planned.
 
 ## Touch controls
 
