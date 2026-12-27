@@ -1,0 +1,35 @@
+{
+  "$schema": "https://recompa.app/schema/recompa.json",
+  "format": 1,
+  "kind": "port",
+  "name": "Hopmon",
+  "game": "Hopmon",
+  "original_platform": "pc",
+  "type": "decomp",
+  "description": "Android port of Hopmon with gamepad and optional touch controls. Requires the original English Hopmon 2.0 ZIP for Windows.",
+  "genres": [
+    "action",
+    "arcade"
+  ],
+  "asset_pattern": "^Hopmon-Android-[0-9]+\\.[0-9]+\\.[0-9]+-arm64-release\\.apk$",
+  "assets": [
+    {
+      "id": "data",
+      "label": "Hopmon 2.0 game archive (Windows, English)",
+      "manual": true,
+      "accepted": [
+        {
+          "sha1": "be9d5f02c37ff0b245b00041e3f8818902794b2f",
+          "label": "Hopmon 2.0 (Windows, English)",
+          "format": "zip"
+        }
+      ],
+      "zip_ok": false,
+      "delivery": {
+        "mode": "in_app_picker"
+      },
+      "instructions_md": "Copy `Hopmon_v2.0_Win_Preinstalled_EN.zip` to your Android device without unpacking or repacking it. If you play without a gamepad, enable **Touch Controls → Virtual controller** first. In Hopmon, open **Game Files → Choose ZIP** and select the original archive.",
+      "romm": false
+    }
+  ]
+}
